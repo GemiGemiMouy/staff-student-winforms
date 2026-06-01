@@ -1,6 +1,6 @@
 # ⚡ Staff & Student Management Hub
 
-![Application Mockup](app_ui_mockup.png)
+![Application Screenshot](app_ui_screenshot.png)
 
 A premium, modern desktop directory application built using C# and Windows Forms on .NET 9.0. This application demonstrates clean MVC-like separation, responsive UI design layouts, and local JSON persistence.
 
