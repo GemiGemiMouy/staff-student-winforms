@@ -1,0 +1,14 @@
+D:\staffmanagement\bin\Debug\net9.0-windows\staffmanagement.exe
+D:\staffmanagement\bin\Debug\net9.0-windows\staffmanagement.deps.json
+D:\staffmanagement\bin\Debug\net9.0-windows\staffmanagement.runtimeconfig.json
+D:\staffmanagement\bin\Debug\net9.0-windows\staffmanagement.dll
+D:\staffmanagement\bin\Debug\net9.0-windows\staffmanagement.pdb
+D:\staffmanagement\obj\Debug\net9.0-windows\staffmanagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\staffmanagement\obj\Debug\net9.0-windows\staffmanagement.AssemblyInfoInputs.cache
+D:\staffmanagement\obj\Debug\net9.0-windows\staffmanagement.AssemblyInfo.cs
+D:\staffmanagement\obj\Debug\net9.0-windows\staffmanagement.csproj.CoreCompileInputs.cache
+D:\staffmanagement\obj\Debug\net9.0-windows\staffmanagement.dll
+D:\staffmanagement\obj\Debug\net9.0-windows\refint\staffmanagement.dll
+D:\staffmanagement\obj\Debug\net9.0-windows\staffmanagement.pdb
+D:\staffmanagement\obj\Debug\net9.0-windows\staffmanagement.genruntimeconfig.cache
+D:\staffmanagement\obj\Debug\net9.0-windows\ref\staffmanagement.dll

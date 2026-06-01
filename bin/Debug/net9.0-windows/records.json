@@ -1,0 +1,44 @@
+[
+  {
+    "Id": "223cd38a-4573-4ccc-80d0-7318294b0719",
+    "Name": "Sophia Martinez",
+    "Age": 21,
+    "Role": "Student",
+    "CreatedAt": "2026-06-01T16:23:21.7298856+07:00"
+  },
+  {
+    "Id": "e8138004-997a-40e7-b166-8a14cdcdbbaf",
+    "Name": "Ethan Gallagher",
+    "Age": 32,
+    "Role": "Teacher",
+    "CreatedAt": "2026-06-01T16:23:21.7331057+07:00"
+  },
+  {
+    "Id": "81f9c5e7-4b2f-4f76-b07b-aee3666dd7e7",
+    "Name": "Olivia Chen",
+    "Age": 19,
+    "Role": "Student",
+    "CreatedAt": "2026-06-01T16:23:21.7331077+07:00"
+  },
+  {
+    "Id": "8cd0b130-821a-4e29-9f0d-331b119424be",
+    "Name": "Marcus Vance",
+    "Age": 45,
+    "Role": "Administrator",
+    "CreatedAt": "2026-06-01T16:23:21.7331098+07:00"
+  },
+  {
+    "Id": "7bd2986d-889a-456b-aab9-42afef1ade2c",
+    "Name": "Amara Okoye",
+    "Age": 28,
+    "Role": "Developer",
+    "CreatedAt": "2026-06-01T16:23:21.7331103+07:00"
+  },
+  {
+    "Id": "ec2951d2-7feb-4b7f-927f-6bc69f194a7a",
+    "Name": "hiii",
+    "Age": 20,
+    "Role": "Manager",
+    "CreatedAt": "2026-06-01T16:29:24.3762422+07:00"
+  }
+]
